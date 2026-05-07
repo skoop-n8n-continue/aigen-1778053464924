@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-image: url('https://skoop-signage-storage-v2-dev.s3.amazonaws.com/TxYjeViag6hk62AZkqYUkgKzLGgRFvhToWzyIBR7uF0=_skoop_media_278da440fae364561c06f46c555dd7a2_275675262.jpeg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+#app-container {
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#weather-info {
+    margin-top: 20px;
+}
+
+h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+/* Add more styles as needed for weather details */
